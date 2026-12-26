@@ -138,6 +138,7 @@ The lists below contain all the official Prometheus exporters that are maintaine
 - [Graphite exporter](https://github.com/prometheus/graphite_exporter) - The exporter for Graphite metrics.
 - [InfluxDB](https://github.com/prometheus/influxdb_exporter) - The exporter for InfluxDB metrics.
 - [JMX exporter](https://github.com/prometheus/jmx_exporter) - The exporter for JMX metrics.
+- [satellite-outage-monitor](https://github.com/founden-bot/satellite-outage-monitor) - Zero-dependency CLI, Prometheus exporter, and Slack/Teams webhook watcher for independent Starlink, Viasat, HughesNet, OneWeb, Iridium, and USCG GPS outage monitoring.
 - [SNMP exporter](https://github.com/prometheus/snmp_exporter) - The exporter for SNMP metrics.
 - [StatsD exporter](https://github.com/prometheus/statsd_exporter) - The exporter for StatsD metrics.
 
